@@ -16,6 +16,6 @@
   "type": "module",
   "exports": {
     ".": "./main.js",
-    "stream": "./stream.js"
+    "./stream": "./stream.js"
   }
 }
